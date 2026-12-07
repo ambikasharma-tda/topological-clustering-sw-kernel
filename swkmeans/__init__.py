@@ -1,8 +1,5 @@
-"""Topological clustering with the sliced Wasserstein kernel.
+"""Topological clustering with the sliced Wasserstein kernel."""
 
-Code for: A. Sharma, V. Aithal and A. Kumar, "Topological Clustering via Sliced Wasserstein Kernels",
-Transactions on Machine Learning Research (2026).
-"""
 from .diagrams import rips_diagrams, alpha_diagrams, ripser_diagrams, keep_most_persistent
 from .sw_kernel import sw_distance, sw_distance_matrix, median_bandwidth, gaussian_kernel, sw_gram, sw_grams_by_degree
 from .kernel_kmeans import kernel_kmeans
