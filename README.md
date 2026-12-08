@@ -11,8 +11,8 @@ and runs kernel k-means on `K_lambda`.
 ## Installation
 
 ```bash
-git clone https://github.com/ambikasharma-tda/topological-clustering-sw-kernel-kmeans
-cd sw-kernel-kmeans
+git clone https://github.com/ambikasharma-tda/topological-clustering-sw-kernel.git
+cd topological-clustering-sw-kernel
 pip install -r requirements.txt
 ```
 
